@@ -15,3 +15,9 @@ In some cases, it may even make sense to separate certain processes across sever
 Docker is the solution to many of these problems.
 
 Docker runs containers that can encapsulate the ROS instances, enabling them to run in virtually any environment and distribute them across multiple machines seamlessly.
+
+---
+
+## Lessons Learned
+
+Getting ROS/Gazebo running in Docker and communicating properly has a huge amount of pitfalls. I've compiled a list of [[Lessons Learned]] from getting this working that I hope will be useful to others.
